@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Topographic contour rings -->
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#10b981" stroke-opacity="0.18" stroke-width="3" stroke-dasharray="12 8"/>
+  <circle cx="256" cy="256" r="165" fill="none" stroke="#10b981" stroke-opacity="0.25" stroke-width="2"/>
+  <!-- Crosshair ticks -->
+  <line x1="256" y1="28" x2="256" y2="62" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+  <line x1="256" y1="450" x2="256" y2="484" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+  <line x1="28" y1="256" x2="62" y2="256" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+  <line x1="450" y1="256" x2="484" y2="256" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+  <!-- Stylized Forest Trees -->
+  <polygon points="168,295 212,210 256,295" fill="#047857"/>
+  <polygon points="256,295 300,210 344,295" fill="#047857"/>
+  <polygon points="196,265 256,155 316,265" fill="#10b981"/>
+  <!-- GPS Location Pin -->
+  <path d="M256 108 C196 108 148 156 148 216 C148 294 256 404 256 404 C256 404 364 294 364 216 C364 156 316 108 256 108 Z" fill="none" stroke="url(#gold)" stroke-width="14"/>
+  <circle cx="256" cy="214" r="34" fill="#022c22" stroke="#fbbf24" stroke-width="10"/>
+  <circle cx="256" cy="214" r="12" fill="#34d399"/>
+</svg>
